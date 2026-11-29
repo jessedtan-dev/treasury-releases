@@ -1,6 +1,26 @@
 {
   "releases": [
     {
+      "version": "1.3.0",
+      "code": 10300,
+      "date": "2026-11-29",
+      "notes": [
+        "A sturdier guided setup: the darkened parts can't be tapped, buckets can be made while adding your first account, categories come before your first entry, and Make it yours comes near the end.",
+        "Tours on a new tracker use example items (removed when the tour ends), open folded parts by themselves, and go through every part of a page.",
+        "While making an entry, Balances on the right edge shows every account and its buckets; a transfer's Use all fills in everything in a bucket.",
+        "Design your widget (Settings → Widget): a button, a card with your corners and a border, or just an icon or emoji; its own colours and words.",
+        "Add entry asks for the amount first, then the account, category and date. Make a new category or budget right there.",
+        "Edit a preset fully, and use transfers in batch entry and in the quick-entry widget. The widget's full form is now on by default.",
+        "A 👁 button shows what you've typed in password boxes, and setup asks for your recovery key's first eight characters.",
+        "Quick looks show the words they change, and the ☰ menu button can float in the corner you choose.",
+        "Entered a debt on the wrong side? Switch it from one of its entries; it warns you which payments flip too.",
+        "Fixed: the fixed tabs no longer slide off the bottom of the screen; a batch row with no budget goes to Unallocated; a refused restore now says why."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.3.0/treasury-1.3.0.apk",
+      "sha256": "d75b664dbb3cfd4c71b7a84d394006fa00918e4b5c943a6be56d7d8c21f458a1",
+      "bytes": 10590437
+    },
+    {
       "version": "1.2.0",
       "code": 10200,
       "date": "2026-11-25",
