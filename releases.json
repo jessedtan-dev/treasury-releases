@@ -1,6 +1,28 @@
 {
   "releases": [
     {
+      "version": "1.3.1",
+      "code": 10301,
+      "date": "2026-11-30",
+      "notes": [
+        "Guided setup: Hide folds the step's box away so you can reach what's under it (like the budgets to tick); a tab brings it back.",
+        "Guided setup: your first entry's Next waits until the amount, account and category are filled in, so Save entry can't get stuck.",
+        "The tour lights up the whole Lent out box, label included, and each tab's step points at its real list instead of the page heading.",
+        "Make it yours and Personalise: picking a quick look shows a words preview, like the colour previews, instead of word lists under every look.",
+        "The Balances drawer takes a third of the screen, in the middle, and each account has an arrow showing it folds.",
+        "Password boxes show a plain eye icon.",
+        "Tours light up each part with its label: form fields with their names, and amounts like Market value or an account's balance with the heading above them.",
+        "Example items for tours are checked as they're set out and tried again if needed; the tour waits until they're on screen, and says so (with Try again) if they can't be made.",
+        "Personalise is sorted into folding groups: Quick looks, Colours and font, Cards and background, Names and words, Tabs and menu, and Home screen.",
+        "On the phone, the widget's look moved from Security to Personalise → Home screen, next to the app icon.",
+        "Tracker Elements → Layout can start Personalise's groups unfolded.",
+        "A tour step whose part isn't on the page now shows just its box, with nothing darkened, instead of lighting the page heading."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.3.1/treasury-1.3.1.apk",
+      "sha256": "d7961bebe12b0098551a90f4f5681c4295646357268710ebf8dc95badcfafcfd",
+      "bytes": 10593845
+    },
+    {
       "version": "1.3.0",
       "code": 10300,
       "date": "2026-11-29",
