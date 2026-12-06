@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "1.5.0",
+      "code": 10500,
+      "date": "2026-12-06",
+      "notes": [
+        "Credit cards: a Card account can be a credit card. Spending lowers its budgets below zero (what it owes); Pay card pays it from another account's same-named budgets, part payments too.",
+        "Card bills: due-date and overdue reminders on the Overview, optional overdue interest as a draft to confirm, and the annual fee with Waived or Add the fee. Debts and the Overview show a Credit cards box.",
+        "Safety nets: the least to keep in each budget, with a marker on its bar and amber when under it. Budgets by account has a List / Chart switch and now includes investment accounts.",
+        "The Toolbox: a round button with the page's top buttons, set up in Personalise. Rearranging the Overview can take sections off and add them back.",
+        "Entries: transfers can go past a budget's balance after a warning and a tick; new accounts, budgets and categories can be made right from the forms (and from the advanced quick entry, with transfer fees); batch entry takes transfer presets; Upcoming starts folded and can delete several at once."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.5.0/treasury-1.5.0.apk",
+      "sha256": "4ac78e46c97b56c30fbeaff9dd237de48754efdd4cab734d6c131457dc9ef6f2",
+      "bytes": 10631754
+    },
+    {
       "version": "1.4.1",
       "code": 10401,
       "date": "2026-12-06",
