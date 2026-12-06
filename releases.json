@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "1.5.1",
+      "code": 10501,
+      "date": "2026-12-06",
+      "notes": [
+        "The Toolbox's items now do what their buttons do (they used to jump to the top), it's on every screen with Help and Settings, and the ☰ list opens above it.",
+        "Quick entry: the budget picker is readable again.",
+        "Long lists open with a search box and headings; accounts are grouped by type and goals are apart from budgets.",
+        "Budgets by account (Chart): each bar is the budget's share of the account's total.",
+        "A blank starting balance means 0, and Credit cards is its own Overview section."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.5.1/treasury-1.5.1.apk",
+      "sha256": "326ecdb36136d0a9e160a473ec75327084bae2979d75947fc4068977d17355c2",
+      "bytes": 10634772
+    },
+    {
       "version": "1.5.0",
       "code": 10500,
       "date": "2026-12-06",
