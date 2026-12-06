@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "1.3.3",
+      "code": 10303,
+      "date": "2026-12-06",
+      "notes": [
+        "Restoring a backup works again after a budget was switched off in an account that once held money in it (the \"bucket can only receive money\" error). Every balance is still checked against the backup.",
+        "A backup from a newer version of the app is refused with \"update this app first\", so nothing is left out quietly.",
+        "Batch rows save as a preset even when a row carries something hidden from before (like a category from before it became a transfer)."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.3.3/treasury-1.3.3.apk",
+      "sha256": "ab3ea7f76df558010f5d0a1e1c910db04e3ae7d219806d2679b568ca3607c743",
+      "bytes": 10596777
+    },
+    {
       "version": "1.3.2",
       "code": 10302,
       "date": "2026-11-30",
