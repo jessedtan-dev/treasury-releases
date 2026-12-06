@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "1.4.0",
+      "code": 10400,
+      "date": "2026-12-06",
+      "notes": [
+        "The Balances panel on entry forms no longer covers the form: keep it open while you type, drag it up or down, and it remembers what you unfolded.",
+        "Transfers ask from which account to which account first, then the budgets.",
+        "Batch entry: Use all on transfer rows, and a summary under the rows of each account's money in, out and net. Use all is kept when you save a preset.",
+        "Personalise: the save button floats at the bottom only when something has changed, with Undo.",
+        "Editing a debt entry: change what happened (Lent, Borrowed, Repaid or Collected). The entry that started a debt switches the whole debt after a warning; other entries move to the right debt or start a new one."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.4.0/treasury-1.4.0.apk",
+      "sha256": "d6874203c81ab2834cb86246d9dc58a1f8298f87aa6dbb90940f28031df33847",
+      "bytes": 10602613
+    },
+    {
       "version": "1.3.3",
       "code": 10303,
       "date": "2026-12-06",
