@@ -1,6 +1,20 @@
 {
   "releases": [
     {
+      "version": "1.4.1",
+      "code": 10401,
+      "date": "2026-12-06",
+      "notes": [
+        "Searching, filtering entries and changing the Overview's month no longer restart the app.",
+        "Quick entry knows your new accounts and budgets straight away, and closing it no longer brings up the fingerprint.",
+        "The widget fills its space at any size (a 2×2 card, a tall icon), with bigger words and a Text size in Personalise → Home screen.",
+        "Every money tip can be hidden for 30 days, a debt with every entry deleted leaves the lists, and the ☰ menu fits its words."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.4.1/treasury-1.4.1.apk",
+      "sha256": "860d08814265413ce2f60d0602c9a12b7fe3aa32f1e76a736d27ebfb4aee007e",
+      "bytes": 10604561
+    },
+    {
       "version": "1.4.0",
       "code": 10400,
       "date": "2026-12-06",
