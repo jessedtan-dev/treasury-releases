@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "1.5.2",
+      "code": 10502,
+      "date": "2026-12-07",
+      "notes": [
+        "Quick entry: picking a preset fills the form (account, category, budgets, details and the amount), and a transfer can go between two budgets of one account.",
+        "Long lists: the search box shows the list's name instead of a jumble, the keyboard waits until you tap it, and the search no longer gets stuck open after using the ☰ menu.",
+        "Overview → Balances: Budget totals, each budget summed across your accounts, as a list or chart, per currency or combined.",
+        "Every bar chart shows each item's share of the total. The Toolbox stays open from page to page until you close it.",
+        "Free up space no longer mentions the online 500 MB limit, and an account whose entries are all deleted can be deleted."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.5.2/treasury-1.5.2.apk",
+      "sha256": "27f14b84733d4a751c3200941b644acdcc3a44ef9cf07954bcefb744b78d5154",
+      "bytes": 10639143
+    },
+    {
       "version": "1.5.1",
       "code": 10501,
       "date": "2026-12-06",
