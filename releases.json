@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "1.6.0",
+      "code": 10600,
+      "date": "2026-12-07",
+      "notes": [
+        "Lite mode: a simpler Treasury with just the everyday parts. Pick it when you set up, or turn it on or off in Settings; nothing is ever deleted when you switch.",
+        "In Lite: simple entry forms, an Overview with Balances, In/Out and Latest entries, the ☰ menu and the Toolbox, and My summary in place of Reports.",
+        "In Lite, the widget's quick entry is just amount, date, note, account and category."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.6.0/treasury-1.6.0.apk",
+      "sha256": "b5b59e1caa6e68edc70af1e454f969ed0091653cb3ac60a4ef352d4502567be9",
+      "bytes": 10649279
+    },
+    {
       "version": "1.5.2",
       "code": 10502,
       "date": "2026-12-07",
