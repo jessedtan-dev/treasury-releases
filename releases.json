@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.7.1",
+      "code": 10701,
+      "date": "2026-12-20",
+      "notes": [
+        "Bring in another tracker: your accounts, budgets and categories are now a list. ✕ leaves one out, ＋ brings it back, a switch does them all, and you can add your own.",
+        "Locked out halfway? It picks up where you left off. What's kept stays on your phone, encrypted.",
+        "A name you already have can be fixed right there: use that one, or rename the new one.",
+        "Set a safety net for each budget while you convert. An amount left empty counts as 0.",
+        "Quick entry: the extra Note box near the top is gone. Details and Notes are further down.",
+        "The entry form's budget buttons are now small icons: add a budget, split evenly, and pour in the rest. Tap the ? beside Budgets to see what each one does. Presets have a ? too.",
+        "In Lite mode the Toolbox starts closed. Prefer it open? Settings → Personalise → Toolbox → Keep the Toolbox open."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.7.1/treasury-1.7.1.apk",
+      "sha256": "f6710bd9bb165103e895a9870467faaf7d7d387f4b6dbbc1f621080b3300222b",
+      "bytes": 10690538
+    },
+    {
       "version": "1.7.0",
       "code": 10700,
       "date": "2026-12-20",
