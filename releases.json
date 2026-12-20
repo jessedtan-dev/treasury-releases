@@ -1,6 +1,21 @@
 {
   "releases": [
     {
+      "version": "1.7.0",
+      "code": 10700,
+      "date": "2026-12-20",
+      "notes": [
+        "Bring in another tracker: read the CSV or Excel export of another app, match its accounts, budgets and categories, and start with your real amounts. Past entries are optional, and it can be undone. In the welcome, and in Settings under Your data.",
+        "Pick a period that has ended and the whole Overview steps back to its last day. One tap brings you back to today.",
+        "The Overview remembers which lists you left open and how you like each chart.",
+        "A Categories section with pies, Budget totals that count money put into investments, and a pie for those too.",
+        "Save as draft in Batch entry, and in the full quick entry form."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.7.0/treasury-1.7.0.apk",
+      "sha256": "4f352f24d898ff03afd10c580e8738866b3d5cf609a74f038922b7dac0215c2c",
+      "bytes": 10682986
+    },
+    {
       "version": "1.6.0",
       "code": 10600,
       "date": "2026-12-07",
