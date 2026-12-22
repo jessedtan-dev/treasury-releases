@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "1.8.0",
+      "code": 10800,
+      "date": "2026-12-23",
+      "notes": [
+        "A starting balance with no budget chosen now goes to Unallocated, as the form says, instead of being refused.",
+        "Every screen says budget, not bucket (or your own word, if you renamed it).",
+        "Pinning an account uses a simple pin icon.",
+        "Entries: picking entries to delete keeps your tab, and your picks stay while you switch between All, Income and the other tabs. A red trash bubble counts them: tap it to see the list, take any off, and Delete selected entries.",
+        "Undoing a conversion now removes what it brought in for good (type UNDO to confirm), instead of filling Trash. Anything you've used elsewhere is archived instead.",
+        "Bring in another tracker explains each step as you go. Don't show again turns that off.",
+        "Toolbox: + Add entry is always in it, it closes after you pick something, and Hide top buttons also hides the Add boxes above lists.",
+        "Credit cards are back inside the Overview's Debts, each with a bar showing how much of its limit is used. With card spending, Balances shows the money you have and what's left after paying your cards, and Spending shows what you paid from your own money.",
+        "Paying a credit card can start from the debt entry form too.",
+        "Your app password and backup password need 8 characters or more, nothing else.",
+        "Restoring a backup on this phone? Use fingerprint instead fills in the saved backup password, if fingerprint unlock is on. A backup from another phone still needs its own password."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.8.0/treasury-1.8.0.apk",
+      "sha256": "d0ab231fcefb3cccf56b1334359a97d464efd7b106f7731b446f7da93b0ade9d",
+      "bytes": 10696306
+    },
+    {
       "version": "1.7.1",
       "code": 10701,
       "date": "2026-12-20",
