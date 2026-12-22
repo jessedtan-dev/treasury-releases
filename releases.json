@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.9.0",
+      "code": 10900,
+      "date": "2026-12-23",
+      "notes": [
+        "The Toolbox now spreads your bubbles: tap it, then tap one, or press and slide to one and let go. They start as Add entry, Search, Help and Settings.",
+        "Hold the Toolbox (right-click on a computer) to pick up to 8 bubbles, grouped by tab, with an icon each. Also in Settings → Personalise → Toolbox.",
+        "Double tap the Toolbox for this page's own buttons, as before.",
+        "On an entry form, a round ✓ beside the Toolbox saves. Hold it for Save and add another, or Save as draft; slide to one and let go, or tap it.",
+        "The Search bubble opens Entries with the search box ready to type in.",
+        "Backups: choose how often the Overview reminds you to send one off the phone (every week, 2 weeks or month, or never) in Settings → Backups. The reminder now has Share a backup now: one tap makes it and opens Share for Gmail, Drive or Files.",
+        "A Backups bubble is available on the phone."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.9.0/treasury-1.9.0.apk",
+      "sha256": "328f91f7cca8f5003bf284d7b24f04b6aff8d955aa55aafd030754a672c7cc27",
+      "bytes": 10703075
+    },
+    {
       "version": "1.8.0",
       "code": 10800,
       "date": "2026-12-23",
