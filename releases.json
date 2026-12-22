@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.10.0",
+      "code": 11000,
+      "date": "2026-12-23",
+      "notes": [
+        "Tabs have icons. Change any of them, and the tabs' order, in Settings → Personalise → Gestures and motion.",
+        "Double tap the tabs to rearrange them: the screen dims, drag a tab (or use its arrows), then tap anywhere to save.",
+        "Swipe left or right to the next tab. Swipes on charts, tables and the screen's edges are left alone.",
+        "Hold for shortcuts: a tab for its functions, an account's name for Edit and View, a budget's bar for its safety net, an entry for Edit, Duplicate and Delete.",
+        "Swipe an entry left to pick it for deleting (Delete still asks), or right to open a copy to check and save.",
+        "Pull down at the top to bring the page within thumb reach; pull further to refresh. Swipe a pop-up down to close it. Swipe the Overview's dates for the period before or after.",
+        "Small animations: tabs slide in, totals count up, bars grow, buttons press in, menus rise, a tick on save. Each one, and each gesture, can be switched off; all animations stay off with your phone's reduce-motion setting."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.10.0/treasury-1.10.0.apk",
+      "sha256": "ebaab52a95432ca9101e69ae4d1bbdc53c9947e2db28e50e23a27f6097913e90",
+      "bytes": 10712935
+    },
+    {
       "version": "1.9.0",
       "code": 10900,
       "date": "2026-12-23",
