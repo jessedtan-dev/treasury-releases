@@ -1,6 +1,26 @@
 {
   "releases": [
     {
+      "version": "1.11.1",
+      "code": 11101,
+      "date": "2026-12-24",
+      "notes": [
+        "Credit cards on the Overview: with a switch off, cards are left out, so your totals, Spending and budgets count only your own money. Switch on to see what's left after paying them.",
+        "Balances, Spending and Budget totals each have their own card switch. Hold any one to switch all three.",
+        "The running balance, ⇅ rearrange and open or fold all are on every list of entries: the Overview, each account and each investment too. ⇅ now sits at the right of the day's date line, and the dates are a little bigger.",
+        "Bubbles: the page behind can no longer scroll while they're out, so sliding onto View or Edit always works.",
+        "Swiping to the next tab: the top bar stays put; only the page slides.",
+        "Calculator: tap in the formula to put the cursor anywhere; keys and ⌫ work right there.",
+        "Calculator: Paste now works (it uses the phone's own clipboard), and pasted amounts drop ₱ and commas.",
+        "Calculator: drag its corner to make it bigger or smaller. It starts smaller than before and remembers your size.",
+        "The Calculator is a standard Toolbox bubble, in place of Search. If you've chosen your own bubbles, hold the Toolbox to add it.",
+        "Settings → Personalise → Gestures and motion: All, Simple and None modes. Simple keeps the slides, pop-ups, save tick and button presses, and turns off holds, other swipes, the pull-down, bounce, count-up, growing bars and shimmer."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.11.1/treasury-1.11.1.apk",
+      "sha256": "5648b9a858ac19309c0511178096f887dde2a2590ddb14dedb78080970fab13b",
+      "bytes": 10748216
+    },
+    {
       "version": "1.11.0",
       "code": 11100,
       "date": "2026-12-23",
