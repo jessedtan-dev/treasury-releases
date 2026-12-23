@@ -1,6 +1,22 @@
 {
   "releases": [
     {
+      "version": "1.10.2",
+      "code": 11002,
+      "date": "2026-12-23",
+      "notes": [
+        "Swipe an entry and it follows your finger, Gmail-style: a bin shows as you slide left (pick it for deleting), a copy icon as you slide right (a copy to check). Let go early and it springs back.",
+        "Hold an account's name: View and Edit bubbles pop out around your finger. Slide onto one to see its name and let go to open it.",
+        "View and Edit open in a pop-up over the darkened page; tap outside it to close. Prefer the page itself? Choose it in Tracker Elements → Layout.",
+        "Hold a budget's bar to set its safety net in a pop-up, without leaving the page.",
+        "Drag slowly toward the next tab: the page follows your finger and the tab's name peeks in. Past halfway it opens; otherwise it springs back.",
+        "Budget bars grow out from the zero line."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.10.2/treasury-1.10.2.apk",
+      "sha256": "d914dfadf980c8132f577e1fdb670945262b496b3031550b5edd7dd597b270fc",
+      "bytes": 10723419
+    },
+    {
       "version": "1.10.1",
       "code": 11001,
       "date": "2026-12-23",
