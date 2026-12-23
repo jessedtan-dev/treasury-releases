@@ -1,6 +1,30 @@
 {
   "releases": [
     {
+      "version": "1.11.0",
+      "code": 11100,
+      "date": "2026-12-23",
+      "notes": [
+        "A calculator: add Calculator to your Toolbox bubbles. It floats over any page and you can drag it by its top bar. Copy and Paste work with other apps.",
+        "Select mode: tap the calculator's Select, then tap amounts on the screen to add them to your sum.",
+        "On an entry form, Send puts the result in the amount box you last touched (or the Amount), without opening it.",
+        "Its history log (=) starts afresh daily; choose weekly, monthly or never in the log. Hiding the calculator keeps your formula until you fully close the app.",
+        "Typing an amount in an entry form or quick entry opens a calculator keypad instead of the number keyboard: 120 + 10% gives 132.00. Phone keyboard switches that box back.",
+        "Credit cards on the Overview: one switch (beside Balances and Budgets) shows what's left after paying your cards, in Balances, Spending and each budget. Card debt with no budget of the same name comes off Unallocated, and a note says so.",
+        "Entries: the running balance switch shows each entry's account balance right after it, and stays on until you switch it off.",
+        "Rearrange a day: tap ⇅ beside a day's date to set the order its entries count in.",
+        "Open or fold every day at once, and Select all shown when picking entries to delete (folded days included).",
+        "Each tab's page shows its tab icon beside the title.",
+        "Bubbles: after a hold you can lift your finger, then slide again onto View, Edit or the save extras; they light up and open on release. The page no longer scrolls or pulls down while bubbles are out.",
+        "Word-only Toolbox bubbles stand in a neat column instead of overlapping.",
+        "Swiping to the next tab: the old page no longer comes back for a moment before the next one; the slide is a little slower and smoother.",
+        "The Overview's boxes/rows switch no longer overlaps its card."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.11.0/treasury-1.11.0.apk",
+      "sha256": "00e02e75151ddab4fd3fcf96aca5cd7f19c2440c06d31b5c3060ef22228471c8",
+      "bytes": 10743348
+    },
+    {
       "version": "1.10.3",
       "code": 11003,
       "date": "2026-12-23",
