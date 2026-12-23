@@ -1,6 +1,26 @@
 {
   "releases": [
     {
+      "version": "1.10.3",
+      "code": 11003,
+      "date": "2026-12-23",
+      "notes": [
+        "Toolbox: tap it, let go, then slide onto a bubble and let go: it opens now. Bubbles grow out of the Toolbox and tuck back in, and each name shows right beside the bubble you're on.",
+        "Hold an account's name and slide onto View or Edit: they light up under your finger now. The same for the save button's extras.",
+        "Behind every set of bubbles the screen goes darker, and what you held (an account's name, a tab, the save button) stays lit.",
+        "Choose your bubbles' shape: circle, diamond, square, the icon alone or the words alone (hold the Toolbox).",
+        "A tab's hold menu opens its choices in a pop-up (or the page, as you chose in Tracker Elements → Layout), and has no Cancel: tap anywhere to close.",
+        "Swiping to the next tab: the page carries on off the screen and the next one slides in, without the flicker.",
+        "Sliding an entry back closes its strip fully; nothing is left showing.",
+        "Pull to refresh is gone, so pulling down only brings the top of the page within reach.",
+        "Customise the Toolbox no longer hides under Android's buttons.",
+        "Searching or filtering Entries keeps you picking entries to delete."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.10.3/treasury-1.10.3.apk",
+      "sha256": "cf57c1e3f9e32f836a3667e858fd9d4d70ae79cf5f6ef5f9afb75a9a3e4ae7c6",
+      "bytes": 10726551
+    },
+    {
       "version": "1.10.2",
       "code": 11002,
       "date": "2026-12-23",
