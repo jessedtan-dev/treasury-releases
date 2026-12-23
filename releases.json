@@ -1,6 +1,27 @@
 {
   "releases": [
     {
+      "version": "1.10.1",
+      "code": 11001,
+      "date": "2026-12-23",
+      "notes": [
+        "Pulling down at the top no longer stutters, and the tab bar stays put when you pull or reach the end of a page.",
+        "Swiping between tabs no longer flickers or jumps: the new page slides in once it's ready.",
+        "Totals count up only when they've changed since you last saw them.",
+        "Swiping the Overview's dates keeps your place on the page.",
+        "Holding a tab shows only that tab's own actions (Add a goal on Goals, Add an account on Accounts…), a little quicker. Holding Tracker Elements rearranges the tabs. No more grey link box while holding.",
+        "Toolbox: slide your finger over the bubbles to see each name, big and near the middle. Choose small, standard or large bubbles when you hold the Toolbox. Double tap lists every function, grouped by tab. The how-to line is now a one-time tip.",
+        "Save and add another and Save as draft have icons, and only the one under your finger lights up.",
+        "Backups: your fingerprint can also confirm Replace my data.",
+        "The Overview's four figures line up evenly, or switch them to one card of rows.",
+        "Paying a credit card from Lend or borrow now happens right there in Add entry.",
+        "Plainer words in the converter's guide."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.10.1/treasury-1.10.1.apk",
+      "sha256": "fc52b66195b796912192217b353e87f2112bfcf184234fe39b983745dc9a7421",
+      "bytes": 10717819
+    },
+    {
       "version": "1.10.0",
       "code": 11000,
       "date": "2026-12-23",
