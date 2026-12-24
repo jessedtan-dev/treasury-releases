@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "1.11.2",
+      "code": 11102,
+      "date": "2026-12-24",
+      "notes": [
+        "Pop-ups close with a small bounce and slide down, instead of vanishing. Saving the main form in a pop-up closes it, and the page underneath stays where you were.",
+        "Calculator: no more flash of a big calculator when it opens or when you swipe between pages.",
+        "Calculator: it can't be dragged or resized off the screen any more; it always stays whole and within reach.",
+        "Calculator: resize it from either bottom corner.",
+        "Toolbox: a touch that starts on or near the Toolbox no longer scrolls the page or swipes to the next tab.",
+        "Hold an account's name or a tab, and without lifting your finger slide onto a choice and let go: it opens.",
+        "Rearranging the tabs: only by holding the Tracker Elements icon. A double tap on the tabs no longer opens it."
+      ],
+      "url": "https://github.com/jessedtan-dev/treasury-releases/releases/download/v1.11.2/treasury-1.11.2.apk",
+      "sha256": "208f352600334a4cc16c13213102bf828432c19b2b9740ff09ee2db9a6c4730c",
+      "bytes": 10749996
+    },
+    {
       "version": "1.11.1",
       "code": 11101,
       "date": "2026-12-24",
